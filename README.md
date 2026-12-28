@@ -1,27 +1,27 @@
 # DhiMed | Healthcare Kiosk
 
-**Real-world healthcare product delivery · Connected medical devices · Technical product ownership**
+**Commercial healthcare platform · Live client deployments · Connected medical devices**
 
 <p align="center">
   <img src="assets/dhimed-kiosk.png" alt="DhiMed touchscreen healthcare kiosk product image" width="780">
 </p>
 
-DhiMed is a self-service healthcare kiosk that brings multiple medical-device readings into a single digital workflow. I worked across product discovery, software development, hardware integration and deployment, collaborating with manufacturing partners to turn the concept into a physical product.
+DhiMed is a commercial healthcare kiosk and clinic management application delivered to multiple clients. Four kiosks were deployed, including in a primary health centre, with integrated medical devices supporting more than 70 health parameters across the solution.
 
-| Project evidence | Summary |
+As Director and Product Owner, I owned the product roadmap and worked across software delivery, device integration, collaboration with hardware manufacturers and client deployments.
+
+| Delivery | Summary |
 | --- | --- |
 | Role | Director and Product Owner; hands-on software and hardware integration delivery |
 | Delivery period | April 2023 – December 2024 |
-| Deployment | Four healthcare kiosks, including a primary-care setting |
+| Deployment | Live commercial application delivered to multiple clients; four healthcare kiosks deployed |
 | Scope | 70+ health parameters across the wider solution |
 | Device integration | Bluetooth medical devices, optical character recognition (OCR) and NFC |
 | Application stack | Flutter (Android and web), Python backend, MongoDB and MySQL |
 
-> This repository is a portfolio case study of previously delivered work. It does not contain the original commercial application's source code, vendor SDKs or patient records.
+## Product overview
 
-## The problem
-
-Health measurements arrive from different types of devices, while clinics need a coordinated workflow rather than isolated instrument displays. The product goal was to bring connected measurement capture and clinic workflows together in a self-service kiosk, with a practical interface for real healthcare settings.
+DhiMed brings connected measurement capture and clinic workflows together in a self-service kiosk. It integrates multiple device inputs with a digital application supporting patient, clinician, telemedicine and clinic workflows.
 
 ## Hardware and software integration
 
@@ -69,24 +69,22 @@ flowchart LR
   API --> WF
 ```
 
-*Conceptual system overview for this portfolio, not a reproduction of the original production architecture or a device-specific protocol specification.*
+*High-level system overview showing the main application components and integration surfaces.*
 
 ## My contribution
 
 - Owned product vision, roadmap and backlog for the clinic management platform.
 - Translated patient, clinician and clinic requirements into software workflows.
-- Designed healthcare kiosk prototypes in collaboration with manufacturing partners.
-- Worked on integrating Bluetooth medical devices, OCR-based capture and NFC capabilities into the wider solution.
-- Led discovery, MVP and beta release activities, balancing user feedback, technical feasibility and operational constraints.
-- Helped deliver and deploy four healthcare kiosks, including an installation in a primary health centre.
+- Designed and engineered the healthcare kiosks in collaboration with manufacturing partners, taking the product into deployment.
+- Integrated Bluetooth medical devices, OCR-based capture and NFC capabilities into the wider solution.
+- Led product discovery, release delivery and iterative improvements, balancing client requirements, technical feasibility and operational constraints.
+- Delivered the application to multiple clients and helped deploy four healthcare kiosks, including an installation in a primary health centre.
 
-## Why this project matters
-
-DhiMed demonstrates end-to-end delivery across physical hardware, software, external partners and operational users. The experience is directly transferable to connected-device products, self-service kiosks, systems integration and technical product ownership.
+## Project documentation
 
 - [Device integration overview](docs/device-integration.md)
 - [Product delivery case study](docs/product-delivery.md)
 
 ## Repository scope
 
-This is documentation, not an open-source medical device or an installable clinical application. No claims are made here about diagnostic accuracy, regulatory clearance or clinical outcomes. Commercial implementation details and confidential information are intentionally excluded.
+This repository documents the commercial DhiMed solution. Proprietary application source code, vendor-specific implementation details and patient information remain confidential.

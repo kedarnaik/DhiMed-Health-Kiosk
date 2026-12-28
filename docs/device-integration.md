@@ -1,10 +1,10 @@
 # Device integration overview
 
-DhiMed combined a physical touchscreen kiosk with a connected-device software workflow. This document describes the integration capabilities at a portfolio level; the commercial implementation and vendor-specific communication details are not published.
+DhiMed combines a physical touchscreen kiosk with device integration and clinic management software. The application was delivered to multiple clients, with four healthcare kiosk deployments.
 
-## Integration surfaces
+## Device and application integration
 
-| Surface | Purpose | Technical considerations |
+| Surface | Purpose | Integration area |
 | --- | --- | --- |
 | Bluetooth devices | Capture readings from supported blood pressure monitors, pulse oximeters, glucometers and scales | Connection lifecycle, device compatibility, pairing, reading transfer and units |
 | OCR capture | Read values from device displays where appropriate | Image quality, recognition confidence, units, and confirmation of extracted values |
@@ -14,29 +14,11 @@ DhiMed combined a physical touchscreen kiosk with a connected-device software wo
 
 The technology stack included Flutter for Android and web, a Python backend and MongoDB/MySQL.
 
-## Integration design discussion
+## Integrated workflow
 
-The following is a **conceptual pattern** for discussing connected-device designs. It is not a claim that these specific abstractions or mechanisms existed in the original implementation.
+- Bluetooth medical devices transfer supported measurements into the kiosk application.
+- OCR captures readings from device displays where applicable.
+- NFC supports contactless interactions separately from clinical measurement capture.
+- The kiosk application connects the capture workflow to the clinic management platform, which supports patient, clinician, telemedicine and clinic workflows.
 
-```mermaid
-flowchart TD
-  S["Start measurement session"] --> D["Choose supported device or input"]
-  D --> C["Acquire reading"]
-  C --> V["Check capture integrity and units"]
-  V --> Q{"Capture valid?"}
-  Q -->|"No"| R["Show capture issue / request recapture"]
-  R --> C
-  Q -->|"Yes"| W["Hand off to application workflow"]
-  W --> E["Complete or repeat as required"]
-```
-
-### Engineering questions for interview discussion
-
-- How do you isolate vendor-specific communication logic from the application interface?
-- How should the workflow handle unavailable, disconnected or incompatible devices?
-- When using OCR, what happens when a value is missing, ambiguous or unreadable?
-- How do you preserve units and distinguish readings from different devices?
-- How should the application avoid unintentionally mixing measurement sessions?
-- Which capture paths can be covered by test doubles before testing against real hardware?
-
-These are engineering considerations, not a published description of clinical safeguards or a claim of completed tests. No patient records, live device endpoints or proprietary integration details are included.
+The integration overview describes the delivered solution at a high level. Proprietary protocols, vendor SDKs and patient information remain confidential.
