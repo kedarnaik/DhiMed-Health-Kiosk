@@ -2,7 +2,7 @@
 
 ## Commercial delivery
 
-DhiMed was a live commercial healthcare application delivered to multiple clients. Four healthcare kiosks were deployed, including in a primary health centre. The application supported patient, doctor, telemedicine and clinic workflows, with integrated medical devices capturing more than 70 health metrics and recording rapid-test information. The smart scale alone captured 50 metrics.
+DhiMed was a live commercial healthcare application delivered to multiple clients. Four healthcare kiosks were deployed, including in a primary health centre. The application supported patient, doctor, telemedicine and clinic workflows, with integrated medical devices (including ECG) capturing more than 70 health metrics and recording rapid-test information. The smart scale alone captured 50 metrics.
 
 ## My role
 
@@ -15,7 +15,7 @@ As Director and Product Owner (April 2023 – December 2024), I owned the produc
 | Discovery | Worked from patient, clinician and clinic requirements |
 | Product ownership | Managed vision, roadmap and backlog |
 | Hardware collaboration | Designed and engineered kiosks with manufacturing partners for deployment |
-| Technical delivery | Integrated medical devices, smart-scale Bluetooth integration, OCR, NFC and software workflows |
+| Technical delivery | Integrated multiple medical devices, including ECG, a Bluetooth-connected smart scale, OCR, NFC and software workflows |
 | Release delivery | Led release delivery and used client feedback to refine priorities |
 | Deployment | Live application delivered to multiple clients; four kiosks deployed |
 | Health metrics | 70+ across the solution, including 50 from the Bluetooth-connected smart scale |

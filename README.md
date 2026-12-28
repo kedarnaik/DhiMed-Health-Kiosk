@@ -17,7 +17,7 @@ As Director and Product Owner, I owned the product roadmap and worked across sof
 | Deployment | Live commercial application delivered to multiple clients; four healthcare kiosks deployed |
 | Health metric coverage | 70+ health metrics across the solution, including 50 captured by the smart scale |
 | Capture catalogue | 23 health-parameter labels and 15 rapid-test labels ([view catalogue](docs/captured-parameters.md)) |
-| Device integration | Model-specific medical-device integrations, Bluetooth, optical character recognition (OCR) and NFC |
+| Device integration | Medical-device integrations, Bluetooth, optical character recognition (OCR) and NFC |
 | Application stack | Flutter (Android and web), Python backend, MongoDB and MySQL |
 
 ## Product overview
@@ -35,6 +35,7 @@ DhiMed brings connected measurement capture and clinic workflows together in a s
 | Digital thermometer | Capture body temperature |
 | Digital stadiometer | Capture height |
 | Haemoglobin analyser | Capture haemoglobin readings |
+| ECG device | Electrocardiogram integration |
 | NFC tags | Support contactless interaction within the solution |
 | Camera and OCR | Capture readings from device displays where applicable |
 | Android tablet | Kiosk application tablet |
@@ -53,6 +54,7 @@ flowchart LR
     TEMP["Digital thermometer"]
     HEIGHT["Digital stadiometer"]
     HB["Haemoglobin analyser"]
+    ECG["ECG device"]
     OCR["Camera / OCR reading capture"]
     NFC["NFC tags"]
   end
@@ -72,6 +74,7 @@ flowchart LR
   TEMP --> CAP
   HEIGHT --> CAP
   HB --> CAP
+  ECG --> CAP
   OCR --> CAP
   NFC --> UI
   CAP --> UI
