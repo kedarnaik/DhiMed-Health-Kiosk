@@ -11,7 +11,7 @@ DhiMed combines a physical touchscreen kiosk with device integration and clinic 
 | Glucometer | Blood glucose |
 | Thermometer | Body temperature |
 | Stadiometer | Height |
-| Smart weighing scale | Bluetooth integration for weight and supported body-composition readings |
+| Smart weighing scale | Bluetooth integration capturing 50 metrics, including weight and body composition |
 | Haemoglobin analyser | Haemoglobin |
 
 ## Kiosk application hardware
@@ -34,9 +34,13 @@ DhiMed combines a physical touchscreen kiosk with device integration and clinic 
 
 The technology stack included Flutter for Android and web, a Python backend and MongoDB/MySQL. Bluetooth integration is explicitly recorded for the smart scale. Device manufacturer and model details are confidential.
 
+## Smart scale integration
+
+The smart weighing scale was integrated via Bluetooth and captured **50 metrics** within the DhiMed application. Its measurements contributed to the solution’s broader coverage of 70+ health metrics, including weight and body composition.
+
 ## Captured measurements and tests
 
-The application recorded 23 health-parameter labels and 15 rapid-test labels, including vital signs, body composition, haemoglobin, blood glucose and rapid-test information. See the [full captured catalogue](captured-parameters.md).
+The documented application catalogue contains 23 health-parameter labels and 15 rapid-test labels, including vital signs, body composition, haemoglobin, blood glucose and rapid-test information. These labels can encompass multiple underlying device metrics. See the [full captured catalogue](captured-parameters.md).
 
 ## Integrated workflow
 

@@ -1,6 +1,6 @@
 # Captured health parameters and rapid tests
 
-DhiMed recorded the following health measurement and rapid-test entries in its deployed commercial application.
+DhiMed captured 70+ health metrics across its deployed commercial application. The smart weighing scale alone captured 50 metrics via Bluetooth, including weight and body-composition measures. The catalogue below records the application’s supplied health-parameter and rapid-test labels.
 
 | Capture type | Recorded labels |
 | --- | ---: |
@@ -8,7 +8,7 @@ DhiMed recorded the following health measurement and rapid-test entries in its d
 | Rapid tests | 15 |
 | **Total documented labels** | **38** |
 
-The total counts application field labels, including related measurements and test types.
+The catalogue counts field labels, whereas device-level metrics refer to individual captured measurements. The 50 smart scale metrics overlap with the health-parameter labels below; these counts should not be added together.
 
 ## Health parameters
 

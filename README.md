@@ -6,7 +6,7 @@
   <img src="assets/dhimed-kiosk.png" alt="DhiMed touchscreen healthcare kiosk product image" width="780">
 </p>
 
-DhiMed is a commercial healthcare kiosk and clinic management application delivered to multiple clients. Four kiosks were deployed, including in a primary health centre, with a digital application capturing health measurements and rapid-test information.
+DhiMed is a commercial healthcare kiosk and clinic management application delivered to multiple clients. Four kiosks were deployed, including in a primary health centre, with a digital application capturing more than 70 health metrics and recording rapid-test information. The Bluetooth-connected smart weighing scale alone captured 50 metrics.
 
 As Director and Product Owner, I owned the product roadmap and worked across software delivery, device integration, collaboration with hardware manufacturers and client deployments.
 
@@ -15,6 +15,7 @@ As Director and Product Owner, I owned the product roadmap and worked across sof
 | Role | Director and Product Owner; hands-on software and hardware integration delivery |
 | Delivery period | April 2023 – December 2024 |
 | Deployment | Live commercial application delivered to multiple clients; four healthcare kiosks deployed |
+| Health metric coverage | 70+ health metrics across the solution, including 50 captured by the smart scale |
 | Capture catalogue | 23 health-parameter labels and 15 rapid-test labels ([view catalogue](docs/captured-parameters.md)) |
 | Device integration | Model-specific medical-device integrations, Bluetooth, optical character recognition (OCR) and NFC |
 | Application stack | Flutter (Android and web), Python backend, MongoDB and MySQL |
@@ -30,7 +31,7 @@ DhiMed brings connected measurement capture and clinic workflows together in a s
 | Digital blood pressure monitor | Capture blood pressure measurements |
 | Pulse oximeter | Capture oxygen saturation and pulse-related readings |
 | Glucometer | Capture blood glucose readings |
-| Smart weighing scale | Bluetooth integration for weight and supported body-composition readings |
+| Smart weighing scale | Bluetooth integration capturing 50 weight and body-composition metrics |
 | Digital thermometer | Capture body temperature |
 | Digital stadiometer | Capture height |
 | Haemoglobin analyser | Capture haemoglobin readings |
@@ -48,7 +49,7 @@ flowchart LR
     BP["Digital BP monitor"]
     OX["Pulse oximeter"]
     GL["Glucometer"]
-    SC["Smart scale - Bluetooth"]
+    SC["Smart scale - Bluetooth / 50 metrics"]
     TEMP["Digital thermometer"]
     HEIGHT["Digital stadiometer"]
     HB["Haemoglobin analyser"]
