@@ -1,0 +1,9 @@
+.env
+.env.*
+*.db
+*.sqlite*
+*.pem
+*.pfx
+*.key
+.DS_Store
+Thumbs.db
