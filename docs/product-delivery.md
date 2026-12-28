@@ -23,7 +23,17 @@ As Developer and Product Owner (April 2023 – December 2024), I owned the produ
 
 ## Decisions and trade-offs
 
-Delivering connected hardware involved balancing the needs of clinical workflows, limitations of available devices, physical kiosk design, software feasibility and user feedback. Discovery and iterative releases helped turn these constraints into delivery priorities.
+### Supporting devices with different interfaces
+
+The device integration strategy combined Bluetooth and optical character recognition (OCR) instead of relying on a single communication method. The Bluetooth-connected smart weighing scale captured 50 metrics; OCR provided a separate capture path for readings from device displays. The trade-off was between direct device communication and broader device compatibility, with different capture paths requiring different handling.
+
+### Unifying measurement capture and clinic workflows
+
+The product combined a Flutter application for Android and web with a Python (FastAPI) backend and MongoDB/MySQL. This kept connected-device acquisition within the wider clinic application, rather than treating the kiosk as a stand-alone measurement device. The trade-off was the additional integration work required to connect multiple device types with patient, clinician and clinic workflows.
+
+### Maintaining separate interaction and measurement functions
+
+NFC and medical-device inputs were integrated as distinct capabilities. NFC supported contactless interaction, while Bluetooth, OCR and connected medical devices supplied health measurements. Keeping these functions separate reflected their different roles in the application.
 
 Proprietary vendor protocols, detailed deployment configurations and patient information remain confidential.
 
