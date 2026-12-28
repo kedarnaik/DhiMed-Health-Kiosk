@@ -6,7 +6,7 @@ DhiMed was a live commercial healthcare application delivered to multiple client
 
 ## My role
 
-As Director and Product Owner (April 2023 – December 2024), I owned the product direction and backlog, worked with software and manufacturing partners, and helped take DhiMed from initial requirements through commercial delivery and deployment.
+As Developer and Product Owner (April 2023 – December 2024), I owned the product direction and backlog, worked with software and manufacturing partners, and helped take DhiMed from initial requirements through commercial delivery and deployment.
 
 ## Product and technical delivery
 

@@ -8,11 +8,11 @@
 
 DhiMed is a commercial healthcare kiosk and clinic management application delivered to multiple clients. Four kiosks were deployed, including in a primary health centre, with a digital application capturing more than 70 health metrics and recording rapid-test information. The Bluetooth-connected smart weighing scale alone captured 50 metrics.
 
-As Director and Product Owner, I owned the product roadmap and worked across software delivery, device integration, collaboration with hardware manufacturers and client deployments.
+As Developer and Product Owner, I owned the product roadmap and worked across software delivery, device integration, collaboration with hardware manufacturers and client deployments.
 
 | Delivery | Summary |
 | --- | --- |
-| Role | Director and Product Owner; hands-on software and hardware integration delivery |
+| Role | Developer and Product Owner |
 | Delivery period | April 2023 – December 2024 |
 | Deployment | Live commercial application delivered to multiple clients; four healthcare kiosks deployed |
 | Health metric coverage | 70+ health metrics across the solution, including 50 captured by the smart scale |
