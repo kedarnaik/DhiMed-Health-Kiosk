@@ -18,7 +18,7 @@ As Developer and Product Owner, I owned the product roadmap and worked across so
 | Health metric coverage | 70+ health metrics across the solution, including 50 captured by the smart scale |
 | Capture catalogue | 23 health-parameter labels and 15 rapid-test labels ([view catalogue](docs/captured-parameters.md)) |
 | Device integration | Medical-device integrations, Bluetooth, optical character recognition (OCR) and NFC |
-| Application stack | Flutter (Android and web), Python backend, MongoDB and MySQL |
+| Application stack | Flutter (Android and web), Python (FastAPI) backend, MongoDB and MySQL |
 
 ## Product overview
 
@@ -63,7 +63,7 @@ flowchart LR
     CAP["Device integration / capture"]
   end
   subgraph P["Clinic management platform"]
-    API["Python backend"]
+    API["Python / FastAPI backend"]
     DB[("MongoDB / MySQL")]
     WF["Patient, doctor and clinic workflows"]
   end

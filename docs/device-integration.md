@@ -31,9 +31,9 @@ DhiMed combines a physical touchscreen kiosk with device integration and clinic 
 | OCR capture | Read values from device displays where appropriate | Image quality, recognition confidence, units, and confirmation of extracted values |
 | NFC | Support contactless interactions | Tag detection and interaction with the appropriate software workflow |
 | Kiosk frontend | Present the capture process and associated software flows | User experience, guided steps, clear status and recovery from interrupted interactions |
-| Clinic backend | Support patient, doctor, telemedicine and clinic workflows | Integration boundaries, data integrity and access control |
+| Python (FastAPI) clinic backend | Support patient, doctor, telemedicine and clinic workflows | Integration boundaries, data integrity and access control |
 
-The technology stack included Flutter for Android and web, a Python backend and MongoDB/MySQL. The smart weighing scale was integrated via Bluetooth. Device manufacturer and model details are confidential.
+The technology stack included Flutter for Android and web, a Python (FastAPI) backend and MongoDB/MySQL. The smart weighing scale was integrated via Bluetooth. Device manufacturer and model details are confidential.
 
 ## Smart weighing scale integration
 
